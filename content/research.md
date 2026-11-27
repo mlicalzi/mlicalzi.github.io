@@ -17,6 +17,10 @@ description: "Information related to research for Marco LiCalzi"
 
 + (with E. Fantinato et al.), [*Beyond migration: How landscape composition and heterogeneity sustain stationary honey bee colony productivity across biogeographical regions*](https://doi.org/10.1016/j.agee.2026.110859), *Agriculture, Ecosystems & Environment*, 2026.
 
++ (with M.A. Yasar), [*Vocabulary aggregation*](10.1007/s00355-026-01657-7), *Social Choice and Welfare*, 2026.
+
++ (with N. Urbinati), [*Vocabulary aggregation*](10.1007/s00355-026-01657-7), *Social Choice and Welfare*, 2026.
+
 ### Current or recent grants
 
 + 2027-2029: *Digi-FALLS: Towards an Integrated and Scalable Ecosystem for Digital Risk-Stratified Fall Prevention and Prehabilitation in Ageing Populations* (PRIN Hybrid)
@@ -25,7 +29,9 @@ description: "Information related to research for Marco LiCalzi"
 
 ### Upcoming or recent conferences
 
-+ [COMSOC 2027](https://comsoc2027.comsoc-community.org/), Paris, 1-3 September 2027
++ [Amases 2027], Pavia, 1-3 September 2027
+
++ [EEA-ESEM 2027](https://www.eea-esem-congresses.org), Prague, 23-27 August 2027
 
 + [SAET 2027], Faro, 20-26 June 2027
 
@@ -35,9 +41,6 @@ description: "Information related to research for Marco LiCalzi"
 
 + [19th Digital Economics Conference](https://www.tse-fr.eu/19th-digital-economics-conference), Toulouse, 7-8 January 2027
 
-+ [Amases Jubilee](https://sites.google.com/uniroma1.it/amases2026), Rome, 3-5 September 2026
-
-+ [EEA-ESEM 2026](https://www.eea-esem-congresses.org), Dublin, 17-21 August 2026
 
 ### Unpublished papers
 
