@@ -29,15 +29,15 @@ description: "Information related to research for Marco LiCalzi"
 
 ### Upcoming or recent conferences
 
-+ [Amases 2027], Pavia, 1-3 September 2027
++ Amases 2027, Pavia, 1-3 September 2027
 
 + [EEA-ESEM 2027](https://www.eea-esem-congresses.org), Prague, 23-27 August 2027
 
-+ [SAET 2027], Faro, 20-26 June 2027
++ SAET 2027, Faro, 20-26 June 2027
 
 + [SAET-EWET 2027](https://sites.google.com/view/saet-ewet-2027/home), Athens, 14-16 June 2027
 
-+ [D-TEA 2027], Paris, 26-28 May 2027
++ D-TEA 2027, Paris, 26-28 May 2027
 
 + [19th Digital Economics Conference](https://www.tse-fr.eu/19th-digital-economics-conference), Toulouse, 7-8 January 2027
 
