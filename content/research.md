@@ -13,7 +13,9 @@ description: "Information related to research for Marco LiCalzi"
 
 + (with E.A. and L.B.), *Averaging targets*, June 2026
 
-+ (with E. Fantinato et al.), [*Beyond migration: How landscape composition and heterogeneity sustain stationary honey bee colony productivity across biogeographical regions*](https://doi.org/10.1016/j.agee.2026.110859), accepted on *Agriculture, Ecosystems & Environment*.
+### Recent publications
+
++ (with E. Fantinato et al.), [*Beyond migration: How landscape composition and heterogeneity sustain stationary honey bee colony productivity across biogeographical regions*](https://doi.org/10.1016/j.agee.2026.110859), *Agriculture, Ecosystems & Environment*, 2026.
 
 ### Current or recent grants
 
